@@ -1,0 +1,273 @@
+/* =========================================
+   Infrastructure Monitoring Dashboard
+   style.css
+========================================= */
+
+/* General */
+
+body {
+    background-color: #0d1117;
+    color: #ffffff;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Headings */
+
+h1, h2, h3, h4, h5 {
+    font-weight: 600;
+}
+
+/* Cards */
+
+.card {
+    background: #161b22;
+    border: 1px solid #30363d;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.35);
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 28px rgba(0,0,0,0.5);
+}
+
+/* Card Header */
+
+.card-header {
+    background: #21262d;
+    border-bottom: 1px solid #30363d;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+/* Card Body */
+
+.card-body {
+    padding: 20px;
+}
+
+/* Progress Bar */
+
+.progress {
+    height: 22px;
+    border-radius: 15px;
+    overflow: hidden;
+    background-color: #2d333b;
+}
+
+.progress-bar {
+    font-weight: bold;
+    color: #ffffff;
+    transition: width 0.5s ease;
+}
+
+/* Bootstrap Color Overrides */
+
+.bg-success {
+    background: #198754 !important;
+}
+
+.bg-warning {
+    background: #ffc107 !important;
+    color: #000000 !important;
+}
+
+.bg-danger {
+    background: #dc3545 !important;
+}
+
+.bg-primary {
+    background: #0d6efd !important;
+}
+
+.bg-info {
+    background: #0dcaf0 !important;
+    color: #000000 !important;
+}
+
+.bg-secondary {
+    background: #21262d !important;
+}
+
+/* Tables */
+
+.table {
+    margin-bottom: 0;
+}
+
+.table-dark {
+    background: #161b22;
+    color: #ffffff;
+}
+
+.table-dark th {
+    background: #21262d;
+    color: #ffffff;
+}
+
+.table-dark td {
+    vertical-align: middle;
+}
+
+.table-hover tbody tr:hover {
+    background: #30363d;
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: rgba(255,255,255,0.04);
+}
+
+/* Search Box */
+
+#searchInput {
+    background: #0d1117;
+    color: #ffffff;
+    border: 1px solid #495057;
+}
+
+#searchInput:focus {
+    background: #0d1117;
+    color: #ffffff;
+    border-color: #0d6efd;
+    box-shadow: 0 0 8px rgba(13,110,253,0.5);
+}
+
+#searchInput::placeholder {
+    color: #9ca3af;
+}
+
+/* Canvas */
+
+canvas {
+    width: 100% !important;
+    max-height: 400px;
+}
+
+/* Footer */
+
+footer {
+    color: #9ca3af;
+}
+
+footer h5 {
+    color: #ffffff;
+}
+
+/* Badges */
+
+.badge {
+    font-size: 14px;
+    padding: 8px 12px;
+}
+
+/* Utility */
+
+.text-center {
+    text-align: center;
+}
+
+.shadow-custom {
+    box-shadow: 0 8px 20px rgba(0,0,0,0.35);
+}
+
+.rounded-custom {
+    border-radius: 15px;
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #161b22;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #0d6efd;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #0b5ed7;
+}
+
+/* Animations */
+
+.card {
+    animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+/* Responsive */
+
+@media (max-width: 992px) {
+
+    h1 {
+        font-size: 30px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    .card {
+        margin-bottom: 20px;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    h1 {
+        font-size: 26px;
+    }
+
+    h3 {
+        font-size: 20px;
+    }
+
+    h4 {
+        font-size: 18px;
+    }
+
+    .table {
+        font-size: 14px;
+    }
+
+}
+
+@media (max-width: 576px) {
+
+    h1 {
+        font-size: 22px;
+    }
+
+    .container-fluid {
+        padding: 15px;
+    }
+
+    .card-body {
+        padding: 15px;
+    }
+
+    canvas {
+        max-height: 300px;
+    }
+
+}
